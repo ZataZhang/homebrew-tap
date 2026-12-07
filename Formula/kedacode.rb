@@ -3,8 +3,8 @@ class Kedacode < Formula
 
   desc "Turn GitHub Issues into a local AI agent queue"
   homepage "https://github.com/ZataZhang/keda"
-  url "https://files.pythonhosted.org/packages/90/6a/1487a53c110d6abcbabc5e6b7b8de3db95267dd4d61b609f1b4d8601d649/kedacode-0.11.0.tar.gz"
-  sha256 "5d3bef62f7507f288dcf1d9ed818e1c0f5d4a817a33b319af17005d8e81758d7"
+  url "https://files.pythonhosted.org/packages/e6/47/1109b7cac9f2e43bae221ed47219b47812a45c7e9b36544e4867dfd1dc0d/kedacode-0.12.0.tar.gz"
+  sha256 "4f159d80d2fdde0c18734d9ce4dc79363ab7425754ac8011f8075049e3fc7259"
   license "Apache-2.0"
 
   depends_on "rust" => :build
